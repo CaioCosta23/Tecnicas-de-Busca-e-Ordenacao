@@ -4,7 +4,7 @@
 typedef struct Node Node;
 
 /**
- * @brief 0
+ * @brief 
  * 
  * @return Node* 
  */
